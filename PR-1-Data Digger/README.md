@@ -106,12 +106,13 @@ graph TD
 ## 📸 Preview
 
 <details align="center">
-<summary>🧾 <b>Click to see 📸 Screenshot : </b></summary>
+<summary>🧾 <b>Click to see 📸 Screenshots : </b></summary>
 
 <div align="center">
 <table>
 <tr>
-<td width="100%" align="center"><b>💻 SQL Code</b><br><br><img src="1_code_ss.png" alt="SQL code screenshot" width="100%"></td>
+<td width="50%" align="center"><b>💻 SQL Code</b><br><br><img src="1_code_ss.png" alt="SQL code screenshot" width="100%"></td>
+<td width="50%" align="center"><b>💻 SQL Output</b><br><br><img src="1_output_ss.png" alt="SQL Output screenshot" width="100%"></td>
 </tr>
 </table>
 </div>
@@ -164,6 +165,7 @@ Run the script from the top, because the queries depend on the tables and data c
 Data-Digger/
 ├── Data Digger.sql       # Database, tables and all 22 queries
 ├── 1_code_ss.png    # SQL code screenshot
+├── 1_output_ss.png   # SQL Output screenshot
 └── README.md
 ```
 
