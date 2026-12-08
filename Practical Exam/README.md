@@ -1,11 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C7C7D,100:2EC4B6&height=280&section=header&text=SMART%20LIBRARY&fontSize=62&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=Practical%20Exam%20%3A%20MySQL%20Management%20System&descSize=20&descAlignY=58" width="100%" alt="Smart Library header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B132B,50:1C7C7D,100:2EC4B6&height=280&section=header&text=SMART%20LIBRARY&fontSize=62&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=Practical%20Exam%20%3A%20Smart%20Library%20Management%20System&descSize=20&descAlignY=58" width="100%" alt="Smart Library header" />
 
 ![MySQL](https://img.shields.io/badge/MySQL-8.0%2B-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Workbench](https://img.shields.io/badge/MySQL-Workbench-0B132B?style=for-the-badge&logo=mysql&logoColor=2EC4B6)
 ![Status](https://img.shields.io/badge/Status-Complete-2EC4B6?style=for-the-badge)
+
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=800&color=2EC4B6&center=true&vCenter=true&repeat=true&width=860&height=55&lines=select+%2A+from+Books+where+available_copies+%3E+0%3B;4+Tables+%C2%B7+12+Tasks+%C2%B7+45+Queries+%C2%B7+44+Records;CRUD+%C2%B7+JOIN+%C2%B7+SUBQUERY+%C2%B7+WINDOW+%C2%B7+CASE;Borrow+%C2%B7+Return+%C2%B7+Track+%C2%B7+Analyze" alt="Typing SQL" />
+
 ![Tables](https://img.shields.io/badge/Tables-4-1C7C7D?style=for-the-badge)
 ![Tasks](https://img.shields.io/badge/Tasks-12-2EC4B6?style=for-the-badge)
 ![Queries](https://img.shields.io/badge/Queries-45-0B132B?style=for-the-badge)
